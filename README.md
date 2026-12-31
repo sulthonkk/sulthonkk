@@ -12,7 +12,7 @@ I'm interested in software development and design, especially creating products 
 
 I enjoy experimenting with different technologies, turning ideas into working products, and figuring things out along the way.
 
-Always curious. Always building. Still figuring things out
+Always curious. Always building. Still figuring things out.
 
 ## &gt; GITHUB STATS
 
