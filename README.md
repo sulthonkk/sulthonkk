@@ -6,6 +6,14 @@
 
 Hey, I'm **Sulthon** (`@sulthonkk`).
 
+I'm a Computer Science student who enjoys building things, exploring new ideas, and learning how things work.
+
+I'm interested in software development and design, especially creating products that are not only functional but also thoughtful, intuitive, and enjoyable to use.
+
+I enjoy experimenting with different technologies, turning ideas into working products, and figuring things out along the way.
+
+Always curious. Always building. Still figuring things out
+
 ## &gt; GITHUB STATS
 
 <p align="center">
