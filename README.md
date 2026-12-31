@@ -1,16 +1,19 @@
-## Hi there 👋
+<p align="center">
+  <img src="./dev-room.gif" width="960" alt="Pixel-art coding room at night with a terminal, a moonlit window, and a sleeping cat">
+</p>
 
-<!--
-**sulthonkk/sulthonkk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# &gt; ABOUT
 
-Here are some ideas to get you started:
+Hey, I'm **Sulthon** (`@sulthonkk`). Here are a few of my projects, from an interactive cat app to a coffee shop backend.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## &gt; PROJECTS
+
+| Project | What it is |
+| :--- | :--- |
+| [Interactive Cat Pet App](https://github.com/sulthonkk/Interactive-Cat-Pet-App) | Interactive virtual cat project |
+| [Jomoro Koffee Backend](https://github.com/sulthonkk/jomoro-koffee-backend) | Backend for Jomoro Koffee |
+| [Suitmedia Frontend Test](https://github.com/sulthonkk/suitmedia-frontend-test-sulthonkk) | My frontend test submission for Suitmedia |
+
+## &gt; ACTIVITY
+
+[Contribution graph](https://github.com/sulthonkk#contribution-graph) · [All repositories](https://github.com/sulthonkk?tab=repositories)
