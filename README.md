@@ -4,16 +4,27 @@
 
 # &gt; ABOUT
 
-Hey, I'm **Sulthon** (`@sulthonkk`). Here are a few of my projects, from an interactive cat app to a coffee shop backend.
+Hey, I'm **Sulthon** (`@sulthonkk`).
+
+## &gt; GITHUB STATS
+
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=sulthonkk&amp;theme=github_dark" alt="GitHub stats for sulthonkk, including stars, commits, pull requests, and issues">
+</p>
 
 ## &gt; PROJECTS
 
-| Project | What it is |
+| Pinned repository | Language |
 | :--- | :--- |
-| [Interactive Cat Pet App](https://github.com/sulthonkk/Interactive-Cat-Pet-App) | Interactive virtual cat project |
-| [Jomoro Koffee Backend](https://github.com/sulthonkk/jomoro-koffee-backend) | Backend for Jomoro Koffee |
-| [Suitmedia Frontend Test](https://github.com/sulthonkk/suitmedia-frontend-test-sulthonkk) | My frontend test submission for Suitmedia |
+| [jomoro-koffee-backend](https://github.com/sulthonkk/jomoro-koffee-backend) | TypeScript |
+| [project_wutheringwares](https://github.com/sulthonkk/project_wutheringwares) | Dart |
+| [momentum](https://github.com/sulthonkk/momentum) | Python |
+| [do-it](https://github.com/sulthonkk/do-it) | TypeScript |
 
 ## &gt; ACTIVITY
 
-[Contribution graph](https://github.com/sulthonkk#contribution-graph) · [All repositories](https://github.com/sulthonkk?tab=repositories)
+<p align="center">
+  <a href="https://github.com/sulthonkk#contribution-graph">
+    <img src="https://ghchart.rshah.org/39d353/sulthonkk" alt="GitHub contribution calendar for sulthonkk" width="900">
+  </a>
+</p>
